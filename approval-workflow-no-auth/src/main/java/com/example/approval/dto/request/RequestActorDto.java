@@ -1,0 +1,7 @@
+package com.example.approval.dto.request;
+
+public record RequestActorDto(
+        String userId,
+        String name,
+        String role) {
+}
